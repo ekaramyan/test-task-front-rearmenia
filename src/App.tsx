@@ -105,7 +105,7 @@ const App = () => {
 					<div className='lg:col-span-8'>
 						{selectedDoc ? (
 							<div className='bg-card rounded-2xl shadow-xl border border-border p-6 md:p-8'>
-								<DocumentDetails doc={selectedDoc} />
+								<DocumentDetails doc={selectedDoc.data} />
 							</div>
 						) : (
 							<div className='bg-card rounded-2xl shadow-xl border border-border p-10 md:p-16 text-center text-muted-foreground'>

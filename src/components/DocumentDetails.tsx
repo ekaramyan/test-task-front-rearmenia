@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import axios from 'axios'
 
-const API_BASE = 'http://localhost:8000'
+const API_BASE = 'http://localhost:8000/api'
 
 interface Props {
 	doc: any
@@ -47,13 +47,13 @@ const DocumentDetails: React.FC<Props> = ({ doc }) => {
 	return (
 		<div className='space-y-6'>
 			<div>
-				<h2 className='text-3xl font-bold text-gray-900'>{doc.title}</h2>
+				<h2 className='text-3xl font-bold text-white-900'>{doc.title}</h2>
 				<p className='text-sm text-gray-500 mt-1'>ID: {doc.id}</p>
 			</div>
 
 			<div className='prose max-w-none'>
 				<h3 className='text-xl font-semibold'>Содержимое:</h3>
-				<div className='whitespace-pre-wrap bg-gray-50 p-4 rounded-lg border border-gray-200'>
+				<div className='whitespace-pre-wrap bg-gray-50 p-4 rounded-lg border border-gray-200 text-black'>
 					{doc.content}
 				</div>
 			</div>
